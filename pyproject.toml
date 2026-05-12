@@ -1,0 +1,10 @@
+ [project]
+ name = "parallel-evm-sim"
+ version = "0.1.0"
+ description = "Prototype parallel transaction execution engine simulator for EVM-like workloads"
+ requires-python = ">=3.10"
+ dependencies = []
+ 
+ [tool.ruff]
+ line-length = 100
+ 
